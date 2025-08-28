@@ -1,0 +1,89 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+
+html{
+    height: 100%;
+}
+
+body{
+    height: 100%;
+}
+
+#container{
+    height: 100%;
+    background-color: rgb(24, 24, 24);
+}
+
+header{
+    height: 20%;
+}
+
+#logo{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+main{
+    height: 60%;
+    display: flex;
+}
+
+#resultado1{
+    background-color: blue;
+    height: 100%;
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    border: 1px solid #ffffff;
+}
+
+#resultado2{
+    background-color: red;
+    height: 100%;
+    width: 40%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 20px;
+    border: 1px solid #ffffff;
+}
+
+#vs{
+    height: 100%;
+    width: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+footer{
+    height: 20%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+button{
+    padding: 20px 100px;
+    border-radius: 30px;
+    border: none;
+    background-color: #310000;
+    color: #d64400;
+    font-size: 25px;
+    font-weight: 550;
+    cursor: pointer;
+}
+
+#imagemDog{
+
+    height: 90%;
+    width: 90%;
+
+}
